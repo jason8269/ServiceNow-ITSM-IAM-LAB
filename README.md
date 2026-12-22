@@ -10,4 +10,5 @@ This project demonstrates simulated enterprise Help Desk, Identity & Access Mana
 
 ## Lab Evidence & Screenshots
 ### Privileged Access Request Triage & Resolution (`INC0010001`)
+<img width="1290" height="794" alt="image" src="https://github.com/user-attachments/assets/ae53fda7-d3f4-45a5-9388-de332a766122" />
 
