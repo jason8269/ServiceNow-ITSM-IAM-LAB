@@ -9,4 +9,5 @@ This project demonstrates simulated enterprise Help Desk, Identity & Access Mana
 * **Incident & Access Request Triage:** Logged, routed, documented, and resolved simulated privileged access-request incidents (`INC0010001`) following Principle of Least Privilege (PoLP) verification workflows.
 
 ## Lab Evidence & Screenshots
-*(Screenshots of `sys_user` provisioning, `pam_vault_admins` group configuration, and `INC0010001` resolution coming soon.)*
+### Privileged Access Request Triage & Resolution (`INC0010001`)
+
